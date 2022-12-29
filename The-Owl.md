@@ -9,7 +9,7 @@
 # Drops
 #### When an owl is killed, it drops:
 
-#### 0–2 [owl feathers](https://minecraft.fandom.com/wiki/Feather). The maximum is increased by 1 per level of [Looting](https://minecraft.fandom.com/wiki/Looting), for a maximum of 0–5 with Looting III.
+#### 0–2 owl feathers. The maximum is increased by 1 per level of [Looting](https://minecraft.fandom.com/wiki/Looting), for a maximum of 0–5 with Looting III.
 
 
 # Behavior
