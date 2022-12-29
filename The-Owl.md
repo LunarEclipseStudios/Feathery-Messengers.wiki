@@ -9,9 +9,7 @@
 # Drops
 #### When an owl is killed, it drops:
 
-#### 0–2 [feathers](https://minecraft.fandom.com/wiki/Feather). The maximum is increased by 1 per level of [Looting](https://minecraft.fandom.com/wiki/Looting), for a maximum of 0–5 with Looting III.
-1 [raw chicken](https://minecraft.fandom.com/wiki/Raw_chicken) (1 [cooked chicken](https://minecraft.fandom.com/wiki/Cooked_chicken) if killed while on [fire](https://minecraft.fandom.com/wiki/Fire)). The maximum is increased by 1 per level of [Looting](https://minecraft.fandom.com/wiki/Looting), for a maximum of 1–4 with Looting III.
-1–3 when killed by a player or tamed wolf.
+#### 0–2 [owl feathers](https://minecraft.fandom.com/wiki/Feather). The maximum is increased by 1 per level of [Looting](https://minecraft.fandom.com/wiki/Looting), for a maximum of 0–5 with Looting III.
 
 
 # Behavior
